@@ -1,0 +1,32 @@
+.profile {
+  text-align: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  margin: 0 auto;
+}
+
+.profile img {
+  width: 170px;
+  border-radius: 50%;
+}
+
+.profile h2{
+  color: #1e7ad6;
+  margin-top: 10px;
+}
+
+.profile h3 {
+  color: #82a8cc;
+  margin-top: 10px;
+  font-style: italic;
+  font-size: medium;
+
+}
+
+.profile p {
+  color: #555;
+  font-style: italic;
+}
+
